@@ -43,5 +43,4 @@ jobs:
           git add -A
           git commit -m "Extract R16 MOVIE Android project" || echo "No changes"
           git push
-defaults:
   
