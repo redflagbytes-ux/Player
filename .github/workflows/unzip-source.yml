@@ -31,9 +31,11 @@ jobs:
           unzip -q "$ZIP_FILE" -d extracted
 
           if [ -d "extracted/R16_MOVIE" ]; then
-            cp -a extracted/R16_MOVIE/. .
+            find extracted/R16_MOVIE -mindepth 1 -maxdepth 1 \
+              ! -name ".github" -exec cp -a {} . \;
           else
-            cp -a extracted/. .
+            find extracted -mindepth 1 -maxdepth 1 \
+              ! -name ".github" -exec cp -a {} . \;
           fi
 
           rm -rf extracted
