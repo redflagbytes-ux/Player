@@ -1,0 +1,7 @@
+name: Extract R16 MOVIE Source
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
