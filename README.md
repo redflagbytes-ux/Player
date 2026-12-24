@@ -51,5 +51,8 @@ No source code from these projects is copied into this starter. See their projec
 3. Let Gradle sync.
 4. Build > Build Bundle(s) / APK(s) > Build APK(s).
 
+## Download the APK from GitHub
+The `Build R16 MOVIE APK` workflow builds a debug APK when changes are pushed to `main` or `master`, and can also be started manually from the repository's Actions tab. After the workflow succeeds, open its run, scroll to **Artifacts**, and download `R16-MOVIE-debug-apk`. Extract the downloaded ZIP to get `app-debug.apk`, then open the APK on your Android device to install it. You may need to allow installs from your browser or file manager.
+
 ## License
 This starter project is provided under Apache-2.0. Third-party dependencies retain their own licenses.
